@@ -1,5 +1,13 @@
 @import "bootstrap/dist/css/bootstrap.min.css";
 
 body{
-    background: white;
+    background: green;
+}
+
+#simboloAbajo {
+   transform: rotate(180deg);
+}
+
+#numeros, #simboloArriba, #simboloAbajo {
+  font-family: "Times New Roman", Georgia, serif;
 }
